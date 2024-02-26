@@ -34,9 +34,8 @@
 
 ## 주요링크
 - 노션 페이지 : [링크](https://www.notion.so/10-8bb49d9df9184ceb8ce257949e3f9990?pvs=4)
-- Git Commit Message Style : [Git Commit Message Style](https://udacity.github.io/git-styleguide/)
-- 코딩 컨벤션 : [BEM](https://github.com/FRONTENDSCHOOL8/TYPIR/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- Git Commit Message Style : [커밋 메시지 스타일](https://github.com/FRONTENDSCHOOL8/TYPIR/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- 코딩 컨벤션 : [코딩 스타일](https://github.com/FRONTENDSCHOOL8/TYPIR/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - eslint, prettier : 에어비앤비
-- 자바스크립트 스타일 : [참고링크](https://github.com/tipjs/javascript-style-guide)
 
 ## 요구사항
