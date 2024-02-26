@@ -6,6 +6,11 @@
 |박지인|김소영|박다은|정예슬|
 |조장|스크럼마스터|노션기록| 코드리뷰, 위키|
 |랜딩, 게시글 작성| 마이페이지, 헤더푸터| 게시판, 상세 페이지| 로그인, 회원가입|
+
+## 프로젝트 개요
+* **총 프로젝트 기간** : 2024.02.19(월) ~ 2024.03.14(목)
+* **프로젝트 주제** : 핀터레스트 스타일 따라입기 공유 커뮤니티, TYPIR
+* **기획 상세내용** : [ppt 링크](https://www.canva.com/design/DAF9UKHfa-E/8cqZ8Rowpx9ij3HK2k6e9Q/edit?utm_content=DAF9UKHfa-E&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 ## 회의기록
 <details>
 <summary>📝 1주차 주간 회고</summary>
