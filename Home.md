@@ -3,7 +3,7 @@
 ## 구성원
 |<img src="https://github.com/FRONTENDSCHOOL8/TYPIR/assets/148925429/aa3cc3c3-0a7a-49ff-953c-83cf4034f633" width=130px height=130px/>|<img src="https://github.com/FRONTENDSCHOOL8/TYPIR/assets/148925429/d7bd8a05-af5b-43f7-9c37-a46197470205" width=130px height=130px/>|<img src="https://github.com/FRONTENDSCHOOL8/TYPIR/assets/148925429/7106e288-e0cb-43ff-9eca-c1675dbfef7c" width=150px height=150px/>|<img src="https://github.com/FRONTENDSCHOOL8/TYPIR/assets/148925429/e63af43f-f0ba-4018-8940-90f094a75060" width=130px height=130px/>|
 |---|---|---|---|
-|박지인|김소영|박다은|정예슬|
+|**박지인**|**김소영**|**박다은**|**정예슬**|
 |조장|스크럼마스터|노션기록| 코드리뷰, 위키|
 |랜딩, 게시글 작성| 마이페이지, 헤더푸터| 게시판, 상세 페이지| 로그인, 회원가입|
 
