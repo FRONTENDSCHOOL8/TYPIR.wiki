@@ -45,5 +45,6 @@
 - 부트캠프에서 제공해주는 시안 혹은 기획 시안 중 선택 가능했음
 - 공간 대여 사이트, 독서앱, 패션앱 등 다양한 아이디어가 나왔음
 - 그 중 현실적으로 가능해보이는 패션앱을 진행하기로 결정함
-- 각자 자신이 맡은 파트의 시안을 figma로 제작하였고, 다 함께 ppt를 만들었음 : [ppt 링크](https://www.canva.com/design/DAF9UKHfa-E/8cqZ8Rowpx9ij3HK2k6e9Q/edit?utm_content=DAF9UKHfa-E&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- 각자 자신이 맡은 파트의 시안을 figma로 제작하였고, 조장 박지인이 디자인 시안을 전반적으로 정리해줌
+- 발표 ppt 제작: [ppt 링크](https://www.canva.com/design/DAF9UKHfa-E/8cqZ8Rowpx9ij3HK2k6e9Q/edit?utm_content=DAF9UKHfa-E&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - 조장 박지인이 프로젝트 기획 발표를 줌으로 진행하였음
