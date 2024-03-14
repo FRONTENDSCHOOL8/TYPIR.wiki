@@ -11,15 +11,16 @@
 * **총 프로젝트 기간** : 2024.02.19(월) ~ 2024.03.14(목)
 * **프로젝트 주제** : 핀터레스트 스타일 따라입기 공유 커뮤니티, TYPIR
 * **기획 상세내용** : [ppt 링크](https://www.canva.com/design/DAF9UKHfa-E/8cqZ8Rowpx9ij3HK2k6e9Q/edit?utm_content=DAF9UKHfa-E&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+* **구현 상세내용** : [ppt 링크](https://www.canva.com/design/DAF_LgaOuo8/8yPV9oME8J9SU1-tAXj6pg/edit?utm_content=DAF_LgaOuo8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 ## 회의기록
 - [[🧾 WEEK 1 팀 회고록|🧾-WEEK-1-팀-회고록]]
 - [[🧾 WEEK 2 팀 회고록|🧾-WEEK-2-팀-회고록]]
 - [[🧾 WEEK 3 팀 회고록|🧾-WEEK-3-팀-회고록]]
+- [[🧾 WEEK 4 팀 회고록|🧾-WEEK-4-팀-회고록]]
 
 ## 주요링크
 - 노션 페이지 : [링크](https://www.notion.so/10-8bb49d9df9184ceb8ce257949e3f9990?pvs=4)
 - Git Commit Message Style : [커밋 메시지 스타일](https://github.com/FRONTENDSCHOOL8/TYPIR/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - 코딩 컨벤션 : [코딩 스타일](https://github.com/FRONTENDSCHOOL8/TYPIR/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - eslint, prettier : 에어비앤비
-
-## 요구사항
